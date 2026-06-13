@@ -1,0 +1,10 @@
+services:
+  ampari:
+    image: ampari:local
+    ports:
+      - "9000:9000"
+    environment:
+      AMPARI_ADMIN_USER: admin
+      AMPARI_ADMIN_PASSWORD: admin
+    volumes:
+      - ./data:/data
